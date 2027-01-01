@@ -1,4 +1,6 @@
 package com.rishi.neetos
+import androidx.compose.foundation.border
+import androidx.compose.material.icons.rounded.ContentCopy
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.horizontalScroll
@@ -470,7 +472,7 @@ internal fun AiTutorScreen() {
                                     },
                                     modifier = Modifier.size(32.dp)
                                 ) {
-                                    Icon(Icons.Default.ContentCopy, "Copy", tint = palette.muted, modifier = Modifier.size(15.dp))
+                                    Icon(Icons.Rounded.ContentCopy, "Copy", tint = palette.muted, modifier = Modifier.size(15.dp))
                                 }
                             }
                         }
